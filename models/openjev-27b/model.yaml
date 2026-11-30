@@ -7,7 +7,6 @@ quantization: Q4_K_M
 disk-size: 18696M # 4 model shards + mmproj
 
 capabilities:
-  - text
   - vision
   - decision
 
